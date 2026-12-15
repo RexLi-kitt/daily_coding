@@ -9,8 +9,6 @@
 #include <string>
 #include <vector>
 
-// 文件格式：魔数 HUF1 + 256 个 64 位小端频率 + 霍夫曼编码数据。
-// 按字节处理，因此文本、图片和 Word 文档都可以使用同一套算法。
 namespace {
 using Frequencies = std::array<std::uint64_t, 256>;
 
